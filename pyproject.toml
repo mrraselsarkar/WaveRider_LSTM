@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "waverider"
+version = "1.0.0"
+description = "WaveRider LSTM: wave-gated recurrent networks for very-short-term solar power forecasting"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.1",
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scipy>=1.10",
+    "scikit-learn>=1.3",
+    "matplotlib>=3.7",
+    "openpyxl>=3.1",
+]
+
+[tool.setuptools.packages.find]
+include = ["waverider*"]

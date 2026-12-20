@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "WaveRider LSTM: Do Periodic Gates Improve Very-Short-Term Solar Power Forecasting?"
+type: software
+license: MIT
+version: 1.0.0
+repository-code: "https://github.com/mrraselsarkar/WaveRider_LSTM"
+authors:
+  - family-names: Sarkar
+    given-names: Md Rasel
+    orcid: "https://orcid.org/0000-0003-0516-8593"
+    affiliation: "RISER Hub, UNSW Canberra"
+  - family-names: Nahar
+    given-names: Mst Jesmin
+    orcid: "https://orcid.org/0000-0002-3384-8687"
+    affiliation: "Begum Rokeya University"
+  - family-names: Ferdaus
+    given-names: Md Meftahul
+    orcid: "https://orcid.org/0000-0002-8833-2274"
+    affiliation: "Louisiana State University New Orleans"
+  - family-names: Ben Slimane
+    given-names: Jihane
+    orcid: "https://orcid.org/0000-0003-4245-322X"
+    affiliation: "Northern Border University"
+  - family-names: Biswas
+    given-names: Tarun Kumer
+    orcid: "https://orcid.org/0009-0003-6574-4836"
+    affiliation: "RISER Hub, UNSW Canberra"
+  - family-names: Anavatti
+    given-names: Sreenatha
+    orcid: "https://orcid.org/0000-0002-4754-8191"
+    affiliation: "UNSW Canberra"
+  - family-names: Khanam
+    given-names: Shapla
+    orcid: "https://orcid.org/0000-0003-4012-086X"
+    affiliation: "Universiti Malaya"
+preferred-citation:
+  type: article
+  title: "WaveRider LSTM: Do Periodic Gates Improve Very-Short-Term Solar Power Forecasting?"
+  journal: "International Transactions on Electrical Energy Systems"
+  year: 2026
+  notes: "Submitted"
+  authors:
+    - family-names: Sarkar
+      given-names: Md Rasel
+    - family-names: Nahar
+      given-names: Mst Jesmin
+    - family-names: Ferdaus
+      given-names: Md Meftahul
+    - family-names: Ben Slimane
+      given-names: Jihane
+    - family-names: Biswas
+      given-names: Tarun Kumer
+    - family-names: Anavatti
+      given-names: Sreenatha
+    - family-names: Khanam
+      given-names: Shapla
